@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>走進英文 Walk into English</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="hud" hidden>
+  <div id="place"><b id="pEn"></b><span id="pZh"></span><p id="goal"></p><p id="prog"></p></div>
+  <div id="tools">
+    <button id="bFind">聽音找物</button><button id="bQuiz">單字測驗</button><button id="bBook">單字本</button><button id="bPins">隱藏標記</button><button id="bMap">地圖</button>
+  </div>
+  <div id="signal" hidden></div>
+  <div id="find" hidden></div>
+  <div id="label" hidden></div>
+  <div id="toast" hidden role="status"></div>
+  <div id="help">WASD／方向鍵走動　拖曳滑鼠轉視角　點物品學單字　點人物對話</div>
+  <div id="pad" aria-label="移動"><button data-k="w">▲</button><button data-k="a">◀</button><button data-k="s">▼</button><button data-k="d">▶</button></div>
+</div>
+<aside id="card" hidden></aside>
+<section id="talk" hidden></section>
+<div id="modal" hidden><div id="sheet" role="dialog" aria-modal="true"></div></div>
+<div id="fade"></div>
+<div id="start">
+  <div class="box">
+    <h1>走進英文</h1>
+    <p class="sub">Walk into English</p>
+    <p>從廚房出門，過馬路、等紅綠燈、買票、搭火車去海邊。看到什麼就點什麼，遇到人就開口聊。</p>
+    <button id="go" class="main">開始</button>
+    <p id="err" class="err" hidden>3D 引擎載入失敗。請確認網路連線後重新整理。</p>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script>if(!window.THREE){document.getElementById('err').hidden=false;document.getElementById('go').disabled=true}</script>
+<script src="js/data.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
